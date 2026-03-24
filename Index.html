@@ -1,0 +1,368 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD HTML 4.01//EN" "http://www.w3.org/TR/html4/strict.dtd">
+<html>
+<head>
+  <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+  <meta http-equiv="Content-Style-Type" content="text/css">
+  <title></title>
+  <meta name="Generator" content="Cocoa HTML Writer">
+  <meta name="CocoaVersion" content="2685.4">
+  <style type="text/css">
+    p.p1 {margin: 0.0px 0.0px 0.0px 0.0px; font: 12.0px Helvetica}
+    p.p2 {margin: 0.0px 0.0px 0.0px 0.0px; font: 12.0px Helvetica; min-height: 14.0px}
+  </style>
+</head>
+<body>
+<p class="p1">&lt;!DOCTYPE html&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;html class="dark" lang="sv"&gt;&lt;head&gt;</p>
+<p class="p1">&lt;meta charset="utf-8"/&gt;</p>
+<p class="p1">&lt;meta content="width=device-width, initial-scale=1.0" name="viewport"/&gt;</p>
+<p class="p1">&lt;title&gt;SAVR Investor B - Historik&lt;/title&gt;</p>
+<p class="p1">&lt;script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"&gt;&lt;/script&gt;</p>
+<p class="p1">&lt;link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;700;800&amp;amp;family=Inter:wght@400;500;600;700&amp;amp;display=swap" rel="stylesheet"/&gt;</p>
+<p class="p1">&lt;link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;amp;display=swap" rel="stylesheet"/&gt;</p>
+<p class="p1">&lt;script id="tailwind-config"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>tailwind.config = {</p>
+<p class="p1"><span class="Apple-converted-space">          </span>darkMode: "class",</p>
+<p class="p1"><span class="Apple-converted-space">          </span>theme: {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>extend: {</p>
+<p class="p1"><span class="Apple-converted-space">              </span>colors: {</p>
+<p class="p1"><span class="Apple-converted-space">                </span>"secondary-fixed-dim": "#d3bbff",</p>
+<p class="p1"><span class="Apple-converted-space">                </span>"on-tertiary-fixed-variant": "#4e3c79",</p>
+<p class="p1"><span class="Apple-converted-space">                </span>"on-primary-fixed-variant": "#0c5300",</p>
+<p class="p1"><span class="Apple-converted-space">                </span>"on-error": "#ffffff",</p>
+<p class="p1"><span class="Apple-converted-space">                </span>"on-error-container": "#93000a",</p>
+<p class="p1"><span class="Apple-converted-space">                </span>"tertiary-container": "#bda8ed",</p>
+<p class="p1"><span class="Apple-converted-space">                </span>"tertiary": "#665492",</p>
+<p class="p1"><span class="Apple-converted-space">                </span>"on-secondary-fixed": "#250059",</p>
+<p class="p1"><span class="Apple-converted-space">                </span>"surface": "#fcf8f8",</p>
+<p class="p1"><span class="Apple-converted-space">                </span>"secondary": "#6f43c0",</p>
+<p class="p1"><span class="Apple-converted-space">                </span>"outline": "#6d7b66",</p>
+<p class="p1"><span class="Apple-converted-space">                </span>"on-primary-container": "#0b5100",</p>
+<p class="p1"><span class="Apple-converted-space">                </span>"inverse-surface": "#313030",</p>
+<p class="p1"><span class="Apple-converted-space">                </span>"on-secondary-fixed-variant": "#5727a6",</p>
+<p class="p1"><span class="Apple-converted-space">                </span>"primary": "#136e00",</p>
+<p class="p1"><span class="Apple-converted-space">                </span>"outline-variant": "#bccbb2",</p>
+<p class="p1"><span class="Apple-converted-space">                </span>"surface-dim": "#dcd9d9",</p>
+<p class="p1"><span class="Apple-converted-space">                </span>"on-primary": "#ffffff",</p>
+<p class="p1"><span class="Apple-converted-space">                </span>"secondary-container": "#a97efd",</p>
+<p class="p1"><span class="Apple-converted-space">                </span>"surface-container": "#f0edec",</p>
+<p class="p1"><span class="Apple-converted-space">                </span>"surface-variant": "#e5e2e1",</p>
+<p class="p1"><span class="Apple-converted-space">                </span>"on-secondary-container": "#3d0088",</p>
+<p class="p1"><span class="Apple-converted-space">                </span>"surface-tint": "#136e00",</p>
+<p class="p1"><span class="Apple-converted-space">                </span>"inverse-primary": "#56e238",</p>
+<p class="p1"><span class="Apple-converted-space">                </span>"surface-container-lowest": "#ffffff",</p>
+<p class="p1"><span class="Apple-converted-space">                </span>"on-background": "#1c1b1b",</p>
+<p class="p1"><span class="Apple-converted-space">                </span>"surface-container-high": "#ebe7e7",</p>
+<p class="p1"><span class="Apple-converted-space">                </span>"on-surface": "#1c1b1b",</p>
+<p class="p1"><span class="Apple-converted-space">                </span>"inverse-on-surface": "#f3f0ef",</p>
+<p class="p1"><span class="Apple-converted-space">                </span>"error-container": "#ffdad6",</p>
+<p class="p1"><span class="Apple-converted-space">                </span>"primary-fixed": "#79ff59",</p>
+<p class="p1"><span class="Apple-converted-space">                </span>"primary-container": "#3fcd21",</p>
+<p class="p1"><span class="Apple-converted-space">                </span>"secondary-fixed": "#ebddff",</p>
+<p class="p1"><span class="Apple-converted-space">                </span>"on-tertiary-container": "#4c3a77",</p>
+<p class="p1"><span class="Apple-converted-space">                </span>"error": "#ba1a1a",</p>
+<p class="p1"><span class="Apple-converted-space">                </span>"surface-container-highest": "#e5e2e1",</p>
+<p class="p1"><span class="Apple-converted-space">                </span>"on-primary-fixed": "#022100",</p>
+<p class="p1"><span class="Apple-converted-space">                </span>"background": "#fcf8f8",</p>
+<p class="p1"><span class="Apple-converted-space">                </span>"on-tertiary": "#ffffff",</p>
+<p class="p1"><span class="Apple-converted-space">                </span>"on-secondary": "#ffffff",</p>
+<p class="p1"><span class="Apple-converted-space">                </span>"surface-bright": "#fcf8f8",</p>
+<p class="p1"><span class="Apple-converted-space">                </span>"surface-container-low": "#f6f3f2",</p>
+<p class="p1"><span class="Apple-converted-space">                </span>"tertiary-fixed": "#e9ddff",</p>
+<p class="p1"><span class="Apple-converted-space">                </span>"primary-fixed-dim": "#56e238",</p>
+<p class="p1"><span class="Apple-converted-space">                </span>"on-tertiary-fixed": "#220d4b",</p>
+<p class="p1"><span class="Apple-converted-space">                </span>"tertiary-fixed-dim": "#d1bcff",</p>
+<p class="p1"><span class="Apple-converted-space">                </span>"on-surface-variant": "#3e4a38"</p>
+<p class="p1"><span class="Apple-converted-space">              </span>},</p>
+<p class="p1"><span class="Apple-converted-space">              </span>fontFamily: {</p>
+<p class="p1"><span class="Apple-converted-space">                </span>"headline": ["Manrope"],</p>
+<p class="p1"><span class="Apple-converted-space">                </span>"body": ["Inter"],</p>
+<p class="p1"><span class="Apple-converted-space">                </span>"label": ["Inter"]</p>
+<p class="p1"><span class="Apple-converted-space">              </span>},</p>
+<p class="p1"><span class="Apple-converted-space">              </span>borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px"},</p>
+<p class="p1"><span class="Apple-converted-space">            </span>},</p>
+<p class="p1"><span class="Apple-converted-space">          </span>},</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;/script&gt;</p>
+<p class="p1">&lt;style&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>.material-symbols-outlined {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p1"><span class="Apple-converted-space">        </span>.hide-scrollbar::-webkit-scrollbar {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>display: none;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p1"><span class="Apple-converted-space">        </span>.hide-scrollbar {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>-ms-overflow-style: none;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>scrollbar-width: none;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p1"><span class="Apple-converted-space">        </span>body {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>background-color: #09090b; /* Zinc 950 for true dark mode */</p>
+<p class="p1"><span class="Apple-converted-space">            </span>color: #f4f4f5;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>min-height: max(884px, 100dvh);</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p1"><span class="Apple-converted-space">        </span>/* Interactive Graph Styles */</p>
+<p class="p1"><span class="Apple-converted-space">        </span>.chart-container:hover .chart-tooltip {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>opacity: 1;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p1"><span class="Apple-converted-space">        </span>.chart-tooltip {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>pointer-events: none;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>transition: opacity 0.2s ease-in-out;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;/style&gt;</p>
+<p class="p1">&lt;/head&gt;</p>
+<p class="p1">&lt;body class="font-body selection:bg-primary-container selection:text-on-primary-container overflow-x-hidden"&gt;</p>
+<p class="p1">&lt;!-- TopAppBar Shell (Fixed Top) --&gt;</p>
+<p class="p1">&lt;header class="fixed top-0 z-50 w-full bg-zinc-950/80 backdrop-blur-xl flex justify-between items-center px-6 py-4"&gt;</p>
+<p class="p1">&lt;div class="flex items-center gap-4"&gt;</p>
+<p class="p1">&lt;button class="flex items-center justify-center w-10 h-10 rounded-full hover:bg-zinc-800 transition-colors active:scale-95"&gt;</p>
+<p class="p1">&lt;span class="material-symbols-outlined text-zinc-400"&gt;arrow_back&lt;/span&gt;</p>
+<p class="p1">&lt;/button&gt;</p>
+<p class="p1">&lt;div class="flex flex-col"&gt;</p>
+<p class="p1">&lt;span class="font-headline text-xl font-bold tracking-tight text-[#3FCD21]"&gt;Investor B&lt;/span&gt;</p>
+<p class="p1">&lt;div class="flex items-center gap-2"&gt;</p>
+<p class="p1">&lt;span class="text-sm font-medium text-zinc-100"&gt;245.50 SEK&lt;/span&gt;</p>
+<p class="p1">&lt;span class="text-[11px] font-bold text-[#3FCD21] px-1.5 py-0.5 bg-[#3FCD21]/10 rounded-full"&gt;+1.2%&lt;/span&gt;</p>
+<p class="p1">&lt;/div&gt;</p>
+<p class="p1">&lt;/div&gt;</p>
+<p class="p1">&lt;/div&gt;</p>
+<p class="p1">&lt;div class="flex items-center gap-2"&gt;</p>
+<p class="p1">&lt;button class="w-10 h-10 flex items-center justify-center rounded-full hover:bg-zinc-800 transition-colors"&gt;</p>
+<p class="p1">&lt;span class="material-symbols-outlined text-zinc-400"&gt;more_vert&lt;/span&gt;</p>
+<p class="p1">&lt;/button&gt;</p>
+<p class="p1">&lt;/div&gt;</p>
+<p class="p1">&lt;/header&gt;</p>
+<p class="p1">&lt;main class="pt-24 pb-32 px-4 max-w-2xl mx-auto space-y-8"&gt;</p>
+<p class="p1">&lt;!-- Hero Price Chart Section --&gt;</p>
+<p class="p1">&lt;section class="chart-container relative h-48 w-full rounded-3xl overflow-hidden bg-zinc-900 cursor-crosshair"&gt;</p>
+<p class="p1">&lt;img alt="Modern minimalist line chart" class="w-full h-full object-cover opacity-80" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBhe5wmVqe5oy9th0lKj4FoqNZcP3AayKCrfFlmZJI6E8I67RcQIlB2EhKomnDkQPZHtWdgJzC7Jo_pHpny8YhZDtTPCEnVb7h8vX-VObPtY-2EyRA71bNTuTG13p7OSZxg5NVl46LCtGJy2-cKre2TWzEnkOZkjGAdnyboku0RlZELUuqEnkeblT1WLY7qZRE0m7cdJfn0eyAQxtDhTRMKc4Rzs7kaLBlPeOlBqhFSnGVRHEHv4w4-GPHxltaugLQLZoNvNCgszIyM"/&gt;</p>
+<p class="p1">&lt;div class="absolute inset-0 bg-gradient-to-t from-zinc-950 via-transparent to-transparent"&gt;&lt;/div&gt;</p>
+<p class="p1">&lt;div class="absolute bottom-4 left-6"&gt;</p>
+<p class="p1">&lt;p class="text-[10px] uppercase tracking-widest text-zinc-500 font-bold"&gt;Portföljens utveckling&lt;/p&gt;</p>
+<p class="p1">&lt;h2 class="text-3xl font-headline font-extrabold text-white"&gt;+12,450.00 SEK&lt;/h2&gt;</p>
+<p class="p1">&lt;/div&gt;</p>
+<p class="p1">&lt;!-- Simple Tooltip Mockup --&gt;</p>
+<p class="p1">&lt;div class="chart-tooltip opacity-0 absolute top-1/2 left-2/3 -translate-x-1/2 -translate-y-1/2 bg-zinc-800/90 backdrop-blur border border-zinc-700 p-2 rounded-lg shadow-2xl"&gt;</p>
+<p class="p1">&lt;p class="text-[10px] text-zinc-400 font-bold uppercase"&gt;12 Mars&lt;/p&gt;</p>
+<p class="p1">&lt;p class="text-sm font-bold text-[#3FCD21]"&gt;248.20 SEK&lt;/p&gt;</p>
+<p class="p1">&lt;/div&gt;</p>
+<p class="p1">&lt;div class="chart-tooltip opacity-0 absolute left-2/3 top-0 bottom-0 w-px bg-[#3FCD21]/30"&gt;&lt;/div&gt;</p>
+<p class="p1">&lt;/section&gt;</p>
+<p class="p1">&lt;!-- Navigation Tabs Shell --&gt;</p>
+<p class="p1">&lt;nav class="flex items-center justify-between px-2 bg-zinc-900/50 rounded-2xl p-1.5"&gt;</p>
+<p class="p1">&lt;button class="flex-1 py-2.5 text-sm font-semibold text-zinc-500 hover:text-zinc-300 transition-all rounded-xl"&gt;Översikt&lt;/button&gt;</p>
+<p class="p1">&lt;button class="flex-1 py-2.5 text-sm font-semibold text-zinc-500 hover:text-zinc-300 transition-all rounded-xl"&gt;Handel&lt;/button&gt;</p>
+<p class="p1">&lt;button class="flex-1 py-2.5 text-sm font-semibold text-[#3FCD21] bg-[#3FCD21]/10 shadow-sm rounded-xl"&gt;Historik&lt;/button&gt;</p>
+<p class="p1">&lt;/nav&gt;</p>
+<p class="p1">&lt;!-- Transaction List Section --&gt;</p>
+<p class="p1">&lt;section class="space-y-4"&gt;</p>
+<p class="p1">&lt;div class="flex items-center justify-between px-2"&gt;</p>
+<p class="p1">&lt;h3 class="text-xs uppercase tracking-[0.2em] font-black text-zinc-500"&gt;Tidigare Transaktioner&lt;/h3&gt;</p>
+<p class="p1">&lt;button class="flex items-center gap-1 text-[10px] font-bold text-zinc-400 bg-zinc-900 px-3 py-1.5 rounded-full hover:bg-zinc-800 transition-colors"&gt;</p>
+<p class="p1">&lt;span&gt;Datum&lt;/span&gt;</p>
+<p class="p1">&lt;span class="material-symbols-outlined text-xs"&gt;south&lt;/span&gt;</p>
+<p class="p1">&lt;/button&gt;</p>
+<p class="p1">&lt;/div&gt;</p>
+<p class="p1">&lt;!-- Filter Chips --&gt;</p>
+<p class="p1">&lt;div class="flex gap-2 overflow-x-auto hide-scrollbar pb-2 px-1"&gt;</p>
+<p class="p1">&lt;button class="filter-chip active flex-shrink-0 px-5 py-2 rounded-full text-xs font-bold border border-zinc-800 bg-zinc-900 text-zinc-400 transition-all active:scale-95 [&amp;amp;.active]:bg-[#3FCD21]/10 [&amp;amp;.active]:text-[#3FCD21] [&amp;amp;.active]:border-[#3FCD21]/30" onclick="filterTransactions('alla')"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>Alla</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;/button&gt;</p>
+<p class="p1">&lt;button class="filter-chip flex-shrink-0 px-5 py-2 rounded-full text-xs font-bold border border-zinc-800 bg-zinc-900 text-zinc-400 transition-all active:scale-95 [&amp;amp;.active]:bg-[#3FCD21]/10 [&amp;amp;.active]:text-[#3FCD21] [&amp;amp;.active]:border-[#3FCD21]/30" onclick="filterTransactions('köp')"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>Köp</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;/button&gt;</p>
+<p class="p1">&lt;button class="filter-chip flex-shrink-0 px-5 py-2 rounded-full text-xs font-bold border border-zinc-800 bg-zinc-900 text-zinc-400 transition-all active:scale-95 [&amp;amp;.active]:bg-[#3FCD21]/10 [&amp;amp;.active]:text-[#3FCD21] [&amp;amp;.active]:border-[#3FCD21]/30" onclick="filterTransactions('sälj')"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>Sälj</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;/button&gt;</p>
+<p class="p1">&lt;/div&gt;</p>
+<p class="p1">&lt;div class="space-y-4" id="transaction-container"&gt;</p>
+<p class="p1">&lt;div class="flex items-center justify-between px-2"&gt;</p>
+<p class="p1">&lt;h3 class="text-[10px] uppercase tracking-[0.1em] font-bold text-zinc-600"&gt;Mars 2024&lt;/h3&gt;</p>
+<p class="p1">&lt;/div&gt;</p>
+<p class="p1">&lt;!-- Transaction Card: Köp --&gt;</p>
+<p class="p1">&lt;div class="transaction-item group relative bg-zinc-900/40 border border-transparent hover:border-zinc-800 transition-all p-5 rounded-[2rem] flex flex-col gap-4" data-type="köp"&gt;</p>
+<p class="p1">&lt;div class="flex justify-between items-start"&gt;</p>
+<p class="p1">&lt;div class="flex gap-4"&gt;</p>
+<p class="p1">&lt;div class="w-12 h-12 rounded-2xl bg-[#3FCD21]/10 flex items-center justify-center"&gt;</p>
+<p class="p1">&lt;span class="material-symbols-outlined text-[#3FCD21]" style="font-variation-settings: 'FILL' 1;"&gt;add_shopping_cart&lt;/span&gt;</p>
+<p class="p1">&lt;/div&gt;</p>
+<p class="p1">&lt;div&gt;</p>
+<p class="p1">&lt;p class="text-zinc-100 font-bold text-lg"&gt;Köp&lt;/p&gt;</p>
+<p class="p1">&lt;p class="text-xs text-zinc-500 font-medium"&gt;14 Mar • kl 10:24&lt;/p&gt;</p>
+<p class="p1">&lt;/div&gt;</p>
+<p class="p1">&lt;/div&gt;</p>
+<p class="p1">&lt;div class="text-right"&gt;</p>
+<p class="p1">&lt;p class="text-zinc-100 font-bold text-lg"&gt;-1,227.50 SEK&lt;/p&gt;</p>
+<p class="p1">&lt;p class="text-xs text-zinc-500 font-medium"&gt;5 st @ 245.50 SEK&lt;/p&gt;</p>
+<p class="p1">&lt;/div&gt;</p>
+<p class="p1">&lt;/div&gt;</p>
+<p class="p1">&lt;div class="flex items-center justify-between pt-4 border-t border-zinc-800/50"&gt;</p>
+<p class="p1">&lt;span class="text-xs text-zinc-500"&gt;Utveckling sedan köp&lt;/span&gt;</p>
+<p class="p1">&lt;div class="flex items-center gap-1.5"&gt;</p>
+<p class="p1">&lt;span class="text-xs font-bold text-[#3FCD21]"&gt;+2.3%&lt;/span&gt;</p>
+<p class="p1">&lt;span class="text-[10px] font-medium text-zinc-400"&gt;(+27.50 SEK)&lt;/span&gt;</p>
+<p class="p1">&lt;span class="material-symbols-outlined text-[#3FCD21] text-sm"&gt;trending_up&lt;/span&gt;</p>
+<p class="p1">&lt;/div&gt;</p>
+<p class="p1">&lt;/div&gt;</p>
+<p class="p1">&lt;/div&gt;</p>
+<p class="p1">&lt;!-- Transaction Card: Sälj --&gt;</p>
+<p class="p1">&lt;div class="transaction-item group relative bg-zinc-900/40 border border-transparent hover:border-zinc-800 transition-all p-5 rounded-[2rem] flex flex-col gap-4" data-type="sälj"&gt;</p>
+<p class="p1">&lt;div class="flex justify-between items-start"&gt;</p>
+<p class="p1">&lt;div class="flex gap-4"&gt;</p>
+<p class="p1">&lt;div class="w-12 h-12 rounded-2xl bg-zinc-800 flex items-center justify-center"&gt;</p>
+<p class="p1">&lt;span class="material-symbols-outlined text-zinc-400" style="font-variation-settings: 'FILL' 1;"&gt;sell&lt;/span&gt;</p>
+<p class="p1">&lt;/div&gt;</p>
+<p class="p1">&lt;div&gt;</p>
+<p class="p1">&lt;p class="text-zinc-100 font-bold text-lg"&gt;Sälj&lt;/p&gt;</p>
+<p class="p1">&lt;p class="text-xs text-zinc-500 font-medium"&gt;08 Mar • kl 15:42&lt;/p&gt;</p>
+<p class="p1">&lt;/div&gt;</p>
+<p class="p1">&lt;/div&gt;</p>
+<p class="p1">&lt;div class="text-right"&gt;</p>
+<p class="p1">&lt;p class="text-[#3FCD21] font-bold text-lg"&gt;+4,850.00 SEK&lt;/p&gt;</p>
+<p class="p1">&lt;p class="text-xs text-zinc-500 font-medium"&gt;20 st @ 242.50 SEK&lt;/p&gt;</p>
+<p class="p1">&lt;/div&gt;</p>
+<p class="p1">&lt;/div&gt;</p>
+<p class="p1">&lt;div class="flex items-center justify-between pt-4 border-t border-zinc-800/50"&gt;</p>
+<p class="p1">&lt;span class="text-xs text-zinc-500"&gt;Realiserat vinst/förlust&lt;/span&gt;</p>
+<p class="p1">&lt;div class="flex items-center gap-1.5"&gt;</p>
+<p class="p1">&lt;span class="text-xs font-bold text-[#3FCD21]"&gt;+240 SEK&lt;/span&gt;</p>
+<p class="p1">&lt;span class="text-[10px] font-medium text-zinc-400"&gt;(+5.2%)&lt;/span&gt;</p>
+<p class="p1">&lt;span class="material-symbols-outlined text-[#3FCD21] text-sm"&gt;check_circle&lt;/span&gt;</p>
+<p class="p1">&lt;/div&gt;</p>
+<p class="p1">&lt;/div&gt;</p>
+<p class="p1">&lt;/div&gt;</p>
+<p class="p1">&lt;div class="flex items-center justify-between px-2 pt-6"&gt;</p>
+<p class="p1">&lt;h3 class="text-[10px] uppercase tracking-[0.1em] font-bold text-zinc-600"&gt;Februari 2024&lt;/h3&gt;</p>
+<p class="p1">&lt;/div&gt;</p>
+<p class="p1">&lt;!-- Transaction Card: Köp (Loss) --&gt;</p>
+<p class="p1">&lt;div class="transaction-item group relative bg-zinc-900/40 border border-transparent hover:border-zinc-800 transition-all p-5 rounded-[2rem] flex flex-col gap-4" data-type="köp"&gt;</p>
+<p class="p1">&lt;div class="flex justify-between items-start"&gt;</p>
+<p class="p1">&lt;div class="flex gap-4"&gt;</p>
+<p class="p1">&lt;div class="w-12 h-12 rounded-2xl bg-[#3FCD21]/10 flex items-center justify-center"&gt;</p>
+<p class="p1">&lt;span class="material-symbols-outlined text-[#3FCD21]" style="font-variation-settings: 'FILL' 1;"&gt;add_shopping_cart&lt;/span&gt;</p>
+<p class="p1">&lt;/div&gt;</p>
+<p class="p1">&lt;div&gt;</p>
+<p class="p1">&lt;p class="text-zinc-100 font-bold text-lg"&gt;Köp&lt;/p&gt;</p>
+<p class="p1">&lt;p class="text-xs text-zinc-500 font-medium"&gt;22 Feb • kl 09:15&lt;/p&gt;</p>
+<p class="p1">&lt;/div&gt;</p>
+<p class="p1">&lt;/div&gt;</p>
+<p class="p1">&lt;div class="text-right"&gt;</p>
+<p class="p1">&lt;p class="text-zinc-100 font-bold text-lg"&gt;-2,400.00 SEK&lt;/p&gt;</p>
+<p class="p1">&lt;p class="text-xs text-zinc-500 font-medium"&gt;10 st @ 240.00 SEK&lt;/p&gt;</p>
+<p class="p1">&lt;/div&gt;</p>
+<p class="p1">&lt;/div&gt;</p>
+<p class="p1">&lt;div class="flex items-center justify-between pt-4 border-t border-zinc-800/50"&gt;</p>
+<p class="p1">&lt;span class="text-xs text-zinc-500"&gt;Utveckling sedan köp&lt;/span&gt;</p>
+<p class="p1">&lt;div class="flex items-center gap-1.5"&gt;</p>
+<p class="p1">&lt;span class="text-xs font-bold text-error"&gt;-1.2%&lt;/span&gt;</p>
+<p class="p1">&lt;span class="text-[10px] font-medium text-zinc-400"&gt;(-28.80 SEK)&lt;/span&gt;</p>
+<p class="p1">&lt;span class="material-symbols-outlined text-error text-sm"&gt;trending_down&lt;/span&gt;</p>
+<p class="p1">&lt;/div&gt;</p>
+<p class="p1">&lt;/div&gt;</p>
+<p class="p1">&lt;/div&gt;</p>
+<p class="p1">&lt;!-- Hidden Content for "Visa Fler" --&gt;</p>
+<p class="p1">&lt;div class="hidden space-y-4" id="extra-transactions"&gt;</p>
+<p class="p1">&lt;div class="transaction-item group relative bg-zinc-900/40 border border-transparent hover:border-zinc-800 transition-all p-5 rounded-[2rem] flex flex-col gap-4" data-type="köp"&gt;</p>
+<p class="p1">&lt;div class="flex justify-between items-start"&gt;</p>
+<p class="p1">&lt;div class="flex gap-4"&gt;</p>
+<p class="p1">&lt;div class="w-12 h-12 rounded-2xl bg-[#3FCD21]/10 flex items-center justify-center"&gt;</p>
+<p class="p1">&lt;span class="material-symbols-outlined text-[#3FCD21]" style="font-variation-settings: 'FILL' 1;"&gt;add_shopping_cart&lt;/span&gt;</p>
+<p class="p1">&lt;/div&gt;</p>
+<p class="p1">&lt;div&gt;</p>
+<p class="p1">&lt;p class="text-zinc-100 font-bold text-lg"&gt;Köp&lt;/p&gt;</p>
+<p class="p1">&lt;p class="text-xs text-zinc-500 font-medium"&gt;10 Feb • kl 11:00&lt;/p&gt;</p>
+<p class="p1">&lt;/div&gt;</p>
+<p class="p1">&lt;/div&gt;</p>
+<p class="p1">&lt;div class="text-right"&gt;</p>
+<p class="p1">&lt;p class="text-zinc-100 font-bold text-lg"&gt;-5,000.00 SEK&lt;/p&gt;</p>
+<p class="p1">&lt;p class="text-xs text-zinc-500 font-medium"&gt;21 st @ 238.10 SEK&lt;/p&gt;</p>
+<p class="p1">&lt;/div&gt;</p>
+<p class="p1">&lt;/div&gt;</p>
+<p class="p1">&lt;div class="flex items-center justify-between pt-4 border-t border-zinc-800/50"&gt;</p>
+<p class="p1">&lt;span class="text-xs text-zinc-500"&gt;Utveckling sedan köp&lt;/span&gt;</p>
+<p class="p1">&lt;div class="flex items-center gap-1.5"&gt;</p>
+<p class="p1">&lt;span class="text-xs font-bold text-[#3FCD21]"&gt;+3.1%&lt;/span&gt;</p>
+<p class="p1">&lt;span class="text-[10px] font-medium text-zinc-400"&gt;(+155.00 SEK)&lt;/span&gt;</p>
+<p class="p1">&lt;span class="material-symbols-outlined text-[#3FCD21] text-sm"&gt;trending_up&lt;/span&gt;</p>
+<p class="p1">&lt;/div&gt;</p>
+<p class="p1">&lt;/div&gt;</p>
+<p class="p1">&lt;/div&gt;</p>
+<p class="p1">&lt;/div&gt;</p>
+<p class="p1">&lt;/div&gt;</p>
+<p class="p1">&lt;!-- Expandable Content Button --&gt;</p>
+<p class="p1">&lt;button class="w-full py-4 rounded-2xl border-2 border-dashed border-zinc-800 text-zinc-500 text-sm font-bold hover:bg-zinc-900/60 hover:border-zinc-700 hover:text-zinc-300 active:scale-[0.99] active:bg-zinc-800 transition-all" id="show-more-btn" onclick="toggleMoreRows()"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>Visa fler transaktioner</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/button&gt;</p>
+<p class="p1">&lt;/section&gt;</p>
+<p class="p1">&lt;!-- Export Action Section --&gt;</p>
+<p class="p1">&lt;section class="pt-8 space-y-4"&gt;</p>
+<p class="p1">&lt;button class="w-full group bg-zinc-100 hover:bg-white text-zinc-950 flex items-center justify-center gap-3 py-4 rounded-2xl transition-all active:scale-[0.98]"&gt;</p>
+<p class="p1">&lt;span class="material-symbols-outlined font-bold text-zinc-950"&gt;picture_as_pdf&lt;/span&gt;</p>
+<p class="p1">&lt;span class="font-bold text-sm"&gt;Exportera transaktionsrapport (PDF)&lt;/span&gt;</p>
+<p class="p1">&lt;/button&gt;</p>
+<p class="p1">&lt;p class="text-center text-[11px] text-zinc-600 font-medium px-8"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>Rapporten inkluderar alla transaktioner för Investor B under valt tidsintervall.</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/p&gt;</p>
+<p class="p1">&lt;/section&gt;</p>
+<p class="p1">&lt;/main&gt;</p>
+<p class="p1">&lt;!-- BottomNavBar Shell --&gt;</p>
+<p class="p1">&lt;nav class="fixed bottom-0 left-0 w-full flex justify-around items-center px-4 pb-8 pt-4 bg-zinc-950/90 backdrop-blur-2xl z-50 rounded-t-[24px]"&gt;</p>
+<p class="p1">&lt;div class="flex flex-col items-center justify-center text-zinc-400 p-2 group hover:text-[#3FCD21] transition-all cursor-pointer"&gt;</p>
+<p class="p1">&lt;span class="material-symbols-outlined mb-1 group-active:scale-90 transition-transform"&gt;insights&lt;/span&gt;</p>
+<p class="p1">&lt;span class="font-['Inter'] text-[11px] font-semibold uppercase tracking-wider"&gt;Översikt&lt;/span&gt;</p>
+<p class="p1">&lt;/div&gt;</p>
+<p class="p1">&lt;div class="flex flex-col items-center justify-center text-[#3FCD21] bg-[#3FCD21]/10 rounded-2xl px-6 py-2.5 transition-all cursor-pointer"&gt;</p>
+<p class="p1">&lt;span class="material-symbols-outlined mb-1" style="font-variation-settings: 'FILL' 1;"&gt;swap_horiz&lt;/span&gt;</p>
+<p class="p1">&lt;span class="font-['Inter'] text-[11px] font-semibold uppercase tracking-wider"&gt;Handel&lt;/span&gt;</p>
+<p class="p1">&lt;/div&gt;</p>
+<p class="p1">&lt;div class="flex flex-col items-center justify-center text-zinc-400 p-2 group hover:text-[#3FCD21] transition-all cursor-pointer"&gt;</p>
+<p class="p1">&lt;span class="material-symbols-outlined mb-1 group-active:scale-90 transition-transform"&gt;history&lt;/span&gt;</p>
+<p class="p1">&lt;span class="font-['Inter'] text-[11px] font-semibold uppercase tracking-wider"&gt;Historik&lt;/span&gt;</p>
+<p class="p1">&lt;/div&gt;</p>
+<p class="p1">&lt;div class="flex flex-col items-center justify-center text-zinc-400 p-2 group hover:text-[#3FCD21] transition-all cursor-pointer"&gt;</p>
+<p class="p1">&lt;span class="material-symbols-outlined mb-1 group-active:scale-90 transition-transform"&gt;account_balance_wallet&lt;/span&gt;</p>
+<p class="p1">&lt;span class="font-['Inter'] text-[11px] font-semibold uppercase tracking-wider"&gt;Portfölj&lt;/span&gt;</p>
+<p class="p1">&lt;/div&gt;</p>
+<p class="p1">&lt;/nav&gt;</p>
+<p class="p1">&lt;!-- Decorative Gradient Background Element --&gt;</p>
+<p class="p1">&lt;div class="fixed top-0 right-0 -z-10 w-[500px] h-[500px] bg-[#3FCD21]/5 blur-[120px] rounded-full translate-x-1/2 -translate-y-1/2 pointer-events-none"&gt;&lt;/div&gt;</p>
+<p class="p1">&lt;script&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>function toggleMoreRows() {</p>
+<p class="p1"><span class="Apple-converted-space">        </span>const extra = document.getElementById('extra-transactions');</p>
+<p class="p1"><span class="Apple-converted-space">        </span>const btn = document.getElementById('show-more-btn');</p>
+<p class="p2"><span class="Apple-converted-space">        </span></p>
+<p class="p1"><span class="Apple-converted-space">        </span>if (extra.classList.contains('hidden')) {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>extra.classList.remove('hidden');</p>
+<p class="p1"><span class="Apple-converted-space">            </span>btn.innerText = 'Visa färre transaktioner';</p>
+<p class="p1"><span class="Apple-converted-space">        </span>} else {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>extra.classList.add('hidden');</p>
+<p class="p1"><span class="Apple-converted-space">            </span>btn.innerText = 'Visa fler transaktioner';</p>
+<p class="p1"><span class="Apple-converted-space">            </span>window.scrollTo({ top: 0, behavior: 'smooth' });</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>function filterTransactions(type) {</p>
+<p class="p1"><span class="Apple-converted-space">        </span>// Update chip active states</p>
+<p class="p1"><span class="Apple-converted-space">        </span>document.querySelectorAll('.filter-chip').forEach(chip =&gt; {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>chip.classList.remove('active');</p>
+<p class="p1"><span class="Apple-converted-space">            </span>if (chip.innerText.toLowerCase() === type) {</p>
+<p class="p1"><span class="Apple-converted-space">                </span>chip.classList.add('active');</p>
+<p class="p1"><span class="Apple-converted-space">            </span>}</p>
+<p class="p1"><span class="Apple-converted-space">        </span>});</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>// Show/Hide items</p>
+<p class="p1"><span class="Apple-converted-space">        </span>const items = document.querySelectorAll('.transaction-item');</p>
+<p class="p1"><span class="Apple-converted-space">        </span>items.forEach(item =&gt; {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>if (type === 'alla') {</p>
+<p class="p1"><span class="Apple-converted-space">                </span>item.style.display = 'flex';</p>
+<p class="p1"><span class="Apple-converted-space">            </span>} else if (item.dataset.type === type) {</p>
+<p class="p1"><span class="Apple-converted-space">                </span>item.style.display = 'flex';</p>
+<p class="p1"><span class="Apple-converted-space">            </span>} else {</p>
+<p class="p1"><span class="Apple-converted-space">                </span>item.style.display = 'none';</p>
+<p class="p1"><span class="Apple-converted-space">            </span>}</p>
+<p class="p1"><span class="Apple-converted-space">        </span>});</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p1">&lt;/script&gt;</p>
+<p class="p1">&lt;/body&gt;&lt;/html&gt;</p>
+</body>
+</html>
